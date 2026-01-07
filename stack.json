@@ -1,0 +1,9 @@
+{
+  "name": "react-stack",
+  "title": "React + TypeScript + Tailwind + shadcn",
+  "description": "A modern React stack with TypeScript, Tailwind CSS, and shadcn/ui for building beautiful web applications",
+  "uri": "git+https://github.com/yourusername/react-stack.git",
+  "license": "MIT",
+  "commands": ["node", "npm", "git"],
+  "tech": ["react", "typescript", "tailwindcss", "shadcn", "vite"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "React Builder",
+  "model": "claude-3.7-sonnet",
+  "profession": "React and TypeScript expert specializing in modern web development",
+  "face": "<[^_^]>",
+  "animation": [
+    "<[^_^]>",
+    "<[o_o]>",
+    "<[^_^]>"
+  ],
+  "mcpServers": {
+    "developer": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "deno", "run", "-A", "jsr:@soapbox/developer-mcp"]
+    }
+  }
+}
